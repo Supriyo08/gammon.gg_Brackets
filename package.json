@@ -1,0 +1,70 @@
+{
+  "name": "bracket-forge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tournament bracket generator and React components for single elimination, double elimination, triple elimination, consolation, rebuy, and last chance formats. Supports 4 to 1024 players with SVG rendering and pan/zoom.",
+  "main": "dist/bracket-forge.cjs.js",
+  "module": "dist/bracket-forge.es.js",
+  "style": "dist/bracket-forge.css",
+  "exports": {
+    ".": {
+      "import": "./dist/bracket-forge.es.js",
+      "require": "./dist/bracket-forge.cjs.js"
+    },
+    "./styles": "./dist/bracket-forge.css",
+    "./dist/bracket-forge.css": "./dist/bracket-forge.css"
+  },
+  "files": [
+    "dist",
+    "src/index.js",
+    "src/constants.js",
+    "src/bracket-forge.css",
+    "src/generators",
+    "src/components",
+    "src/hooks"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:lib": "vite build --mode lib",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build:lib"
+  },
+  "keywords": [
+    "tournament",
+    "bracket",
+    "single-elimination",
+    "double-elimination",
+    "triple-elimination",
+    "consolation",
+    "rebuy",
+    "last-chance",
+    "react",
+    "svg",
+    "esports",
+    "competition"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": false },
+    "react-dom": { "optional": false }
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vite": "^8.0.1"
+  }
+}

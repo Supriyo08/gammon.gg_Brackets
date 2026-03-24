@@ -1,0 +1,277 @@
+/* ============================================
+   Tournament Bracket Generator - Styles
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #0a0a0a;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Header */
+.app-header {
+  padding: 16px 24px 8px;
+  border-bottom: 1px solid #222;
+  background: #111;
+}
+
+.app-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.format-desc {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+/* Controls */
+.controls {
+  padding: 12px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 1px solid #222;
+  background: #111;
+}
+
+.format-selector {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.format-btn {
+  padding: 6px 14px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.15s;
+}
+
+.format-btn:hover {
+  border-color: #555;
+  color: #ddd;
+}
+
+.format-btn.active {
+  background: #2ecc71;
+  border-color: #2ecc71;
+  color: #000;
+  font-weight: 600;
+}
+
+.player-count-selector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.player-count-selector label {
+  font-size: 13px;
+  color: #888;
+  margin-right: 4px;
+}
+
+.count-btn {
+  padding: 4px 12px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: monospace;
+  transition: all 0.15s;
+}
+
+.count-btn:hover {
+  border-color: #555;
+  color: #ddd;
+}
+
+.count-btn.active {
+  background: #3498db;
+  border-color: #3498db;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Main bracket area */
+.bracket-main {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.bracket-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.bracket-controls {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.bracket-controls button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: #ddd;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+
+.bracket-controls button:last-of-type {
+  width: auto;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.bracket-controls button:hover {
+  background: #2a2a2a;
+  border-color: #555;
+}
+
+.bracket-info {
+  font-size: 11px;
+  color: #666;
+  margin-left: 8px;
+  font-family: monospace;
+}
+
+.bracket-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.bracket-empty,
+.bracket-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #666;
+  font-size: 16px;
+}
+
+.bracket-error {
+  color: #e74c3c;
+}
+
+/* Footer */
+.app-footer {
+  padding: 8px 24px;
+  border-top: 1px solid #222;
+  background: #111;
+  font-size: 12px;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+}
+
+.legend-item::before {
+  content: '';
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.legend-item.winners::before {
+  background: #2ecc71;
+}
+
+.legend-item.losers::before {
+  background: #e74c3c;
+}
+
+.legend-item.finals::before {
+  background: #f1c40f;
+}
+
+.legend-item.consolation-leg::before {
+  background: #9b59b6;
+}
+
+.legend-item.rebuy-leg::before {
+  background: #3498db;
+}
+
+.legend-item.lastlife-leg::before {
+  background: #e84393;
+}
+
+/* SVG match hover effect */
+.match-group:hover rect {
+  stroke-width: 2.5;
+  filter: brightness(1.3);
+}
+
+.match-group:hover text {
+  fill: #fff;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
